@@ -56,17 +56,20 @@ Focus: Web Development • Social Platform • Pet Tech
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/profile/stats.svg" />
-  <img height="180em" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/profile/top-langs.svg" />
+  <img height="180em" src="./profile/stats.svg" />
+  <img height="180em" src="./profile/top-langs.svg" />
 </p>
+
+
 
 ### 📈 Contribution Activity
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/profile/activity-graph.svg" alt="GitHub Activity Graph"/>
+<img src="./profile/activity-graph.svg" alt="GitHub Activity Graph"/>
 
 ### 🐍 Contribution Graph
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/dist/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+<img src="./dist/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+
 
 ### 🎨 Creative & Design Projects
 
