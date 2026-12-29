@@ -60,12 +60,6 @@ Focus: Web Development • Social Platform • Pet Tech
   <img height="180em" src="./profile/top-langs.svg" />
 </p>
 
-
-
-### 📈 Contribution Activity
-
-<img src="./profile/activity-graph.svg" alt="GitHub Activity Graph"/>
-
 ### 🐍 Contribution Graph
 
 <img src="./dist/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
